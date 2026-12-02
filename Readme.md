@@ -25,7 +25,7 @@ Marketplace sellers in Europe must provide different compliance documents depend
 - **Admins** manage users and roles
 It also includes **Orion**, an AI compliance copilot built with Spring AI that answers questions about sellers, documents and regulations in natural language, using the API's own data.
  
-> Final project of the Ironhack Java Backend Bootcamp (2026).
+> Final project of the Ironhack Java AI Backend Development Bootcamp (2026).
  
 ---
  
