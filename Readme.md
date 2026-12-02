@@ -110,16 +110,15 @@ Authorization: Bearer <token>
 ---
  
 ## 📡 API endpoints
- 
-<details>
-<summary><b>Authentication</b></summary>
+
+### Authentication
+
 | Function | Method | Endpoint | Access |
 |----------|--------|----------|--------|
 | Login | POST | `/api/login` | Public |
- 
-</details>
-<details>
-<summary><b>Users</b></summary>
+
+### Users
+
 | Function | Method | Endpoint | Access |
 |----------|--------|----------|--------|
 | Get all users | GET | `/api/users` | Agent |
@@ -128,10 +127,9 @@ Authorization: Bearer <token>
 | Get user by id | GET | `/api/users/{id}` | Seller, Agent |
 | Update user by id | PUT | `/api/users/{id}` | Seller, Agent |
 | Delete user by id | DELETE | `/api/users/{id}` | Admin |
- 
-</details>
-<details>
-<summary><b>User profiles</b></summary>
+
+### User profiles
+
 | Function | Method | Endpoint | Access |
 |----------|--------|----------|--------|
 | Get all user profiles | GET | `/api/user-profile` | Agent |
@@ -139,19 +137,17 @@ Authorization: Bearer <token>
 | Get user profile by user id | GET | `/api/user-profile/by-user/{userId}` | Seller, Agent |
 | Get user profile by id | GET | `/api/user-profile/{id}` | Seller, Agent |
 | Update user profile | PUT | `/api/user-profile/{userId}` | Seller |
- 
-</details>
-<details>
-<summary><b>Roles</b></summary>
+
+### Roles
+
 | Function | Method | Endpoint | Access |
 |----------|--------|----------|--------|
 | Create a new role | POST | `/api/roles` | Admin |
 | Add role to user | POST | `/api/roles/add-to-user` | Admin |
 | Delete a role by name | DELETE | `/api/roles/delete/roleName` | Admin |
- 
-</details>
-<details>
-<summary><b>Regulations</b></summary>
+
+### Regulations
+
 | Function | Method | Endpoint | Access |
 |----------|--------|----------|--------|
 | Get all regulations | GET | `/api/regulation` | Agent, Regulation Manager |
@@ -160,10 +156,9 @@ Authorization: Bearer <token>
 | Get regulation by id | GET | `/api/regulation/{id}` | Regulation Manager |
 | Update regulation by id | PUT | `/api/regulation/{id}` | Regulation Manager |
 | Delete regulation by id | DELETE | `/api/regulation/{id}` | Regulation Manager, Admin |
- 
-</details>
-<details>
-<summary><b>Compliance documents</b></summary>
+
+### Compliance documents
+
 | Function | Method | Endpoint | Access |
 |----------|--------|----------|--------|
 | Get all compliance documents | GET | `/api/compliance-document` | Agent |
@@ -174,18 +169,16 @@ Authorization: Bearer <token>
 | Get document by id | GET | `/api/compliance-document/{id}` | Agent |
 | Update document by id | PUT | `/api/compliance-document/{id}` | Agent |
 | Delete document by id | DELETE | `/api/compliance-document/{id}` | Agent, Admin |
- 
-</details>
-<details>
-<summary><b>AI copilot & greeting</b></summary>
+
+### AI copilot & greeting
+
 | Function | Method | Endpoint | Access |
 |----------|--------|----------|--------|
 | Copilot greeting | GET | `/orion/hello` | Public |
 | Ask the copilot (with memory) | GET | `/orion/compliance_copilot/{conversationId}?question=...` | Authenticated |
 | Greeting | GET | `/api/greet` | Public |
 | Personal greeting | GET | `/api/greet/personal` | Authenticated |
- 
-</details>
+
 Any other request requires authentication.
  
 ---
