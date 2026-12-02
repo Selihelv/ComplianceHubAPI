@@ -31,7 +31,7 @@ It also includes **Orion**, an AI compliance copilot built with Spring AI that a
  
 ## 💡 Why I built it
  
-Before moving into software development, I spent nearly four years at **Amazon** in Barcelona and Istanbul, on the **Seller Engagement** and **Amazon Ads** teams, working daily with marketplace sellers across Europe.
+Before moving into software development, I spent nearly four years at **Amazon** in Barcelona, on the **Seller Engagement** and **Amazon Ads** teams, working daily with marketplace sellers across Europe.
  
 I saw first-hand how much friction compliance creates. Every marketplace asks for different documents, sellers often don't know what is missing, and the teams supporting them have to follow up case by case. ComplianceHub is my answer to that problem from the engineering side: a backend that makes the requirements per marketplace explicit, gives each seller a clear compliance status and lets reviewers work from a single source of truth.
  
